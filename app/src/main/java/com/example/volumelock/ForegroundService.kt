@@ -87,7 +87,6 @@ class ForegroundService : Service() {
             .setPriority(NotificationCompat.PRIORITY_LOW)
             .setOnlyAlertOnce(true)
             .setOngoing(true)            // 用户不能手动划掉
-            .setShowBadge(false)
             .setProgress(max, cur, false)
             .setContentIntent(openPi)
             // 顺序：音量-  锁屏  音量+
